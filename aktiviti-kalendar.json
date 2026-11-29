@@ -3,70 +3,9 @@
   "source": "Kalendar ITQSHHB",
   "sourceTab": "Aktiviti",
   "dateWindow": {
-    "from": "2026-11-23",
-    "to": "2026-12-06"
+    "from": "2026-11-30",
+    "to": "2026-12-13"
   },
-  "lastSyncedAt": "2026-11-24T07:16:00.250Z",
-  "events": [
-    {
-      "title": "Musabaqah Hafazan",
-      "start": "2026-11-23",
-      "end": "2026-11-26",
-      "startTime": "",
-      "endTime": "",
-      "category": "Majlis",
-      "venue": "PPPQ MABIMS",
-      "audience": ""
-    },
-    {
-      "title": "Halal Awareness : Bengkel Ibadah Korban",
-      "start": "2026-11-23",
-      "end": "2026-11-23",
-      "startTime": "08:30",
-      "endTime": "12:00",
-      "category": "Hal Ehwal Pelajar",
-      "venue": "Dewan Kuliah & Ruang Legar Admin",
-      "audience": ""
-    },
-    {
-      "title": "Bengkel Media: Canva",
-      "start": "2026-11-23",
-      "end": "2026-11-23",
-      "startTime": "08:45",
-      "endTime": "11:30",
-      "category": "Kokurikulum",
-      "venue": "Makmal Komputer",
-      "audience": "10 orang media, Nadi Media DTAQ & Biro Media MPP"
-    },
-    {
-      "title": "Lawatan Ilmiah",
-      "start": "2026-11-23",
-      "end": "2026-11-23",
-      "startTime": "09:30",
-      "endTime": "11:15",
-      "category": "Kokurikulum",
-      "venue": "Balai Khazanah",
-      "audience": ""
-    },
-    {
-      "title": "Lawatan Ilmiah",
-      "start": "2026-11-24",
-      "end": "2026-11-24",
-      "startTime": "09:30",
-      "endTime": "11:15",
-      "category": "Lawatan",
-      "venue": "Balai Khazanah",
-      "audience": ""
-    },
-    {
-      "title": "Majlis Penutup Persekolahan",
-      "start": "2026-11-25",
-      "end": "2026-11-25",
-      "startTime": "09:00",
-      "endTime": "11:30",
-      "category": "Hal Ehwal Pelajar",
-      "venue": "Kampus Kekal",
-      "audience": ""
-    }
-  ]
+  "lastSyncedAt": "2026-11-29T16:16:01.962Z",
+  "events": []
 }
